@@ -1,25 +1,17 @@
-### Hi there, I am Josh, the Polyglot Programmer! 👋
+### Hi, I'm Josh
 
- - Have you seen my Youtube Channel? No!! [Click here and subscribe!](https://www.youtube.com/channel/UChPHCzqD9j92zJyTLyWirfQ)
- - What about my Medium articles? [Follow me!](https://thepolyglotprogrammer.medium.com/)
- 
- - [Here it is my LinkedIn!](https://www.linkedin.com/in/jo%C3%A3o-henrique-machado-silva-54884815/)
- 
- - 📫 [You can find out more about me here.](https://thepolyglotprogrammer.com/)
- 
- ![joaoh82's github stats](https://github-readme-stats.vercel.app/api?username=joaoh82&show_icons=true)
+AI-native engineer, forward-deployed consultant and DevTools builder. AI Native Staff Engineer at Carv by day. I build developer tools with AI and agentic workflows, in the open. Built by Nurt.
 
-<!--
-**joaoh82/joaoh82** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+| Project | What it is | Links |
+| --- | --- | --- |
+| **rustunnel** ![stars](https://img.shields.io/github/stars/joaoh82/rustunnel?style=flat) | Self-hostable secure tunnels with an MCP server, so agents can open and close tunnels | [rustunnel.com](https://rustunnel.com) · [repo](https://github.com/joaoh82/rustunnel) |
+| **SQLRite** ![stars](https://img.shields.io/github/stars/joaoh82/rust_sqlite?style=flat) | Embedded SQL + vector database in Rust | [sqlritedb.com](https://www.sqlritedb.com/) · [repo](https://github.com/joaoh82/rust_sqlite) |
+| **Flotta** | Open source runtime that hosts each client's agent on its own cloud computer, with its own memory | [flotta.dev](https://flotta.dev) · [repo](https://github.com/joaoh82/flotta) |
+| **Quintal** | Open source spatial office for coding agents: see what each agent is doing, walk up and talk to it | [quintal.sh](https://quintal.sh) · [repo](https://github.com/joaoh82/quintal) |
+| **yardsort** ![stars](https://img.shields.io/github/stars/joaoh82/yardsort?style=flat) | Orchestrate coding agents across parallel worktrees on Linux, macOS and Windows | [yardsort.sh](https://yardsort.sh) · [repo](https://github.com/joaoh82/yardsort) |
 
-Here are some ideas to get you started:
+**What I work on:** agentic systems, MCP servers, LLM infrastructure, evals and observability, Rust, Go, Python and TypeScript. 24 years engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Content:** AI-native engineering videos as The Polyglot Programmer on [YouTube](https://www.youtube.com/channel/UChPHCzqD9j92zJyTLyWirfQ) and [Twitch](https://www.twitch.tv/thepolyglotprogrammer). X: [@CodePolyglot](https://x.com/CodePolyglot)
+
+**Work with me** as a forward-deployed engineer: [cal.com/joshmachado](https://cal.com/joshmachado) · nurttech@gmail.com
